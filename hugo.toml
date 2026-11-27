@@ -1,0 +1,4 @@
+baseURL = '/'
+languageCode = 'en-us'
+title = 'Holli Severns — Graphic Designer'
+disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']

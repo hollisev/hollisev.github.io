@@ -1,0 +1,446 @@
+{
+  "olympic-accordian": {
+    "images": [
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/X2827723143490567956582120189284/booklet.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/01.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/R2827723143416780980287281982820/booklet5.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/02.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/G2827723143342994003992443776356/booklet9.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/03.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/N2827723143269207027697605569892/booklet13.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/04.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/Y2827723143195420051402767363428/booklet17.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/05.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/C2827723143121633075107929156964/booklet21.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/06.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/L2827723143047846098813090950500/booklet25.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/07.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/W2827723143472121212508410637668/booklet2.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/08.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/J2827723143398334236213572431204/booklet6.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/09.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/Y2827723143324547259918734224740/booklet10.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/10.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/G2827723143250760283623896018276/booklet14.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/11.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/K2827723143176973307329057811812/booklet18.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/12.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/Y2827723143103186331034219605348/booklet22.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/13.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/L2827723143010952610665671847268/booklet27.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/14.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/T2827723143453674468434701086052/booklet3.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/15.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/K2827723143379887492139862879588/booklet7.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/16.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/B2827723143306100515845024673124/booklet11.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/17.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/J2827723143232313539550186466660/booklet15.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/18.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/N2827723143158526563255348260196/booklet19.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/19.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/V2827723143084739586960510053732/booklet23.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/20.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/B2827723142974059122518252744036/booklet30.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/21.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/D2827723143435227724360991534436/booklet4.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/22.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/O2827723143361440748066153327972/booklet8.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/23.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/J2827723143287653771771315121508/booklet12.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/24.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/K2827723143213866795476476915044/booklet16.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/25.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/R2827723143140079819181638708580/booklet20.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/26.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/H2827723143066292842886800502116/booklet24.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/27.jpg"
+      },
+      {
+        "height": "2400",
+        "src": "https://freight.cargo.site/w/600/q/75/i/E2827723142955612378444543192420/booklet31.jpg",
+        "width": "1500",
+        "local": "projects/olympic-accordian/28.jpg"
+      },
+      {
+        "height": "1600",
+        "src": "https://freight.cargo.site/w/1500/q/75/i/S2882701042919926401046323555684/IMG_1505.JPG",
+        "width": "2400",
+        "local": "projects/olympic-accordian/29.jpg"
+      },
+      {
+        "height": "1600",
+        "src": "https://freight.cargo.site/w/1500/q/75/i/D2882701043049053609562290416996/IMG_1496.JPG",
+        "width": "2400",
+        "local": "projects/olympic-accordian/30.jpg"
+      }
+    ],
+    "text": "HOLLI SEVERNS\nHOME\nCLIENTS\nPROJECTS\nABOUT\nCONTACT\nOLYMPIC EVENT ACCORDION\u00a0BOOK\nEDITORIAL DESIGN, BRANDING, ILLUSTRATION, TYPOGRAPHY | KNOXVILLE, TN | 2026\n\n\n\nExplored the Women\u2019s Olympic Giant Slalom through data-driven storytelling and information design. By combining diagrams, charts, timelines, and technical analysis, the project explains how the event works, from course anatomy and equipment evolution to performance patterns and Olympic history, culminating in a visual breakdown of the 2026 race and its decisive moments. The design focuses on translating complex athletic data into clear visual systems that reveal how speed, terrain, and precision shape the outcome of the sport.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ud83d\udc8c HOLLIS.SEV@GMAIL.COM \u00a0 \u00a0\u260e\ufe0f 312-933-7184 \u00a0 \u00a0\ud83e\udec2 LINKEDIN"
+  },
+  "born-to-wander": {
+    "images": [
+      {
+        "height": "1470",
+        "src": "https://freight.cargo.site/w/400/q/75/i/N2704415817981784760084442017124/Screenshot-2025-12-19-at-2.04.24PM.png",
+        "width": "1972",
+        "local": "projects/born-to-wander/01.png"
+      },
+      {
+        "height": "2000",
+        "src": "https://freight.cargo.site/w/400/q/75/i/Y2704353001099723116211228536164/168.png",
+        "width": "1622",
+        "local": "projects/born-to-wander/02.png"
+      },
+      {
+        "height": "1661",
+        "src": "https://freight.cargo.site/w/400/q/75/i/J2704353000952149163621552123236/165.png",
+        "width": "2000",
+        "local": "projects/born-to-wander/03.png"
+      },
+      {
+        "height": "1824",
+        "src": "https://freight.cargo.site/w/400/q/75/i/E2704415818129358712674118430052/Screenshot-2025-12-19-at-2.03.49PM.png",
+        "width": "1410",
+        "local": "projects/born-to-wander/04.png"
+      },
+      {
+        "height": "700",
+        "src": "https://freight.cargo.site/w/400/q/75/i/S2704364143910821072687010835812/coins-copy.png",
+        "width": "1024",
+        "local": "projects/born-to-wander/05.png"
+      },
+      {
+        "height": "1403",
+        "src": "https://freight.cargo.site/w/800/q/75/i/T2704353001081276372137518984548/169.png",
+        "width": "2000",
+        "local": "projects/born-to-wander/06.png"
+      },
+      {
+        "height": "1597",
+        "src": "https://freight.cargo.site/w/800/q/75/i/F2704353001044382883990099881316/166.png",
+        "width": "2000",
+        "local": "projects/born-to-wander/07.png"
+      },
+      {
+        "height": "1594",
+        "src": "https://freight.cargo.site/w/800/q/75/i/I2704353001062829628063809432932/167.png",
+        "width": "2000",
+        "local": "projects/born-to-wander/08.png"
+      },
+      {
+        "height": "2000",
+        "src": "https://freight.cargo.site/w/200/q/75/i/B2704353001431764509538000465252/143.png",
+        "width": "2000",
+        "local": "projects/born-to-wander/09.png"
+      },
+      {
+        "height": "2000",
+        "src": "https://freight.cargo.site/w/200/q/75/i/S2704353001376424277316871810404/140.png",
+        "width": "2000",
+        "local": "projects/born-to-wander/10.png"
+      },
+      {
+        "height": "2000",
+        "src": "https://freight.cargo.site/w/200/q/75/i/Q2704353001394871021390581362020/141.png",
+        "width": "2000",
+        "local": "projects/born-to-wander/11.png"
+      },
+      {
+        "height": "2000",
+        "src": "https://freight.cargo.site/w/200/q/75/i/N2704353001450211253611710016868/144.png",
+        "width": "2000",
+        "local": "projects/born-to-wander/12.png"
+      },
+      {
+        "height": "2000",
+        "src": "https://freight.cargo.site/w/200/q/75/i/S2704353001357977533243162258788/139.png",
+        "width": "2000",
+        "local": "projects/born-to-wander/13.png"
+      }
+    ],
+    "text": "HOLLI SEVERNS\nHOME\nCLIENTS\nPROJECTS\nABOUT\nCONTACT\nBORN TO WANDER BOARD GAME\nEDITORIAL DESIGN, BRANDING, ILLUSTRATION, TYPOGRAPHY | KNOXVILLE, TN | 2025\n\n\n\nDeveloped a human-centered storytelling project rooted in research, listening, and relationship-building. Over the course of a semester, I partnered with an older adult from the Knoxville O\u2019Connor Senior Center, Francine, and met with her consistently in person and virtually, engaging in open-ended conversations to understand her lived experiences, values, and memories. Through this research process, I gathered qualitative insights by listening closely, asking thoughtful questions, and documenting stories shared across multiple touchpoints, shaping both the content and structure of the outcome. The result is an interactive board game that translates personal narratives into a reflective experience centered on storytelling rather than competition. The game encourages players to slow down, engage with memory, and recognize the value of connection across generations. This project strengthened my ability to conduct empathetic research, synthesize qualitative information, and transform real human stories into intentional design.\n\n\n\n\n\n\n\n\n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ud83d\udc8c HOLLIS.SEV@GMAIL.COM \u00a0 \u00a0\u260e\ufe0f 312-933-7184 \u00a0 \u00a0\ud83e\udec2 LINKEDIN"
+  },
+  "taverna-27": {
+    "images": [
+      {
+        "height": "1228",
+        "src": "https://freight.cargo.site/w/800/q/75/i/G2972296219709980963308118109540/204.png",
+        "width": "3000",
+        "local": "projects/taverna-27/01.png"
+      },
+      {
+        "height": "1143",
+        "src": "https://freight.cargo.site/w/800/q/75/i/D2972296917863903920993518120292/206.png",
+        "width": "3000",
+        "local": "projects/taverna-27/02.png"
+      },
+      {
+        "height": "1840",
+        "src": "https://freight.cargo.site/w/800/q/75/i/Q2972296219617747242939570351460/209.png",
+        "width": "3000",
+        "local": "projects/taverna-27/03.png"
+      },
+      {
+        "height": "1913",
+        "src": "https://freight.cargo.site/w/800/q/75/i/S2972296219580853754792151248228/210.png",
+        "width": "2965",
+        "local": "projects/taverna-27/04.png"
+      },
+      {
+        "height": "2828",
+        "src": "https://freight.cargo.site/w/1000/q/75/i/B2972296219636193987013279903076/203.png",
+        "width": "1821",
+        "local": "projects/taverna-27/05.png"
+      },
+      {
+        "height": "2412",
+        "src": "https://freight.cargo.site/w/600/q/75/i/W2972296917882350665067227671908/207.png",
+        "width": "3000",
+        "local": "projects/taverna-27/06.png"
+      }
+    ],
+    "text": "HOLLI SEVERNS\nHOME\nCLIENTS\nPROJECTS\nABOUT\nCONTACT\nTAVERNA 27\nEDITORIAL DESIGN, BRANDING, LOGO DESIGN, ILLUSTRATION | CHICAGO, IL | 2025\n\n\n\n\n\n \n\n\n\ud83d\udc8c HOLLIS.SEV@GMAIL.COM \u00a0 \u00a0\u260e\ufe0f 312-933-7184 \u00a0 \u00a0\ud83e\udec2 LINKEDIN"
+  },
+  "poolside": {
+    "images": [
+      {
+        "height": "1856",
+        "src": "https://freight.cargo.site/w/600/q/75/i/E2589909530362572455426616880484/46-copy.png",
+        "width": "667",
+        "local": "projects/poolside/01.png"
+      },
+      {
+        "height": "1877",
+        "src": "https://freight.cargo.site/w/600/q/75/i/U2589909530381019199500326432100/46.png",
+        "width": "609",
+        "local": "projects/poolside/02.png"
+      },
+      {
+        "height": "1787",
+        "src": "https://freight.cargo.site/w/600/q/75/i/U2589909530325678967279197777252/47.png",
+        "width": "704",
+        "local": "projects/poolside/03.png"
+      },
+      {
+        "height": "1898",
+        "src": "https://freight.cargo.site/w/600/q/75/i/L2589909530344125711352907328868/48.png",
+        "width": "897",
+        "local": "projects/poolside/04.png"
+      }
+    ],
+    "text": "HOLLI SEVERNS\nHOME\nCLIENTS\nPROJECTS\nABOUT\nCONTACT\nPOOLSIDE BAR + GRILL\nEDITORIAL DESIGN, BRANDING | MYRTLE BEACH, SC | 2025-2026\n\n\n\n\n\n\n\ud83d\udc8c HOLLIS.SEV@GMAIL.COM \u00a0 \u00a0\u260e\ufe0f 312-933-7184 \u00a0 \u00a0\ud83e\udec2 LINKEDIN"
+  },
+  "mr-e's": {
+    "images": [
+      {
+        "height": "2474",
+        "src": "https://freight.cargo.site/w/1000/q/75/i/Z2972301615308835547057127583076/211.png",
+        "width": "3000",
+        "local": "projects/mr-es/01.png"
+      },
+      {
+        "height": "2517",
+        "src": "https://freight.cargo.site/w/1000/q/75/i/D2972301615290388802983418031460/212.png",
+        "width": "3000",
+        "local": "projects/mr-es/02.png"
+      },
+      {
+        "height": "1852",
+        "src": "https://freight.cargo.site/w/600/q/75/i/E2589778671761104474260499754340/16.png",
+        "width": "1349",
+        "local": "projects/mr-es/03.png"
+      },
+      {
+        "height": "1890",
+        "src": "https://freight.cargo.site/w/600/q/75/i/P2589778671779551218334209305956/17.png",
+        "width": "1341",
+        "local": "projects/mr-es/04.png"
+      },
+      {
+        "height": "2000",
+        "src": "https://freight.cargo.site/w/800/q/75/i/W2589778671816444706481628409188/18.png",
+        "width": "2000",
+        "local": "projects/mr-es/05.png"
+      },
+      {
+        "height": "3000",
+        "src": "https://freight.cargo.site/w/800/q/75/i/L2972302595292114462877057183076/195.png",
+        "width": "2403",
+        "local": "projects/mr-es/06.png"
+      }
+    ],
+    "text": "HOLLI SEVERNS\nHOME\nCLIENTS\nPROJECTS\nABOUT\nCONTACT\nMR. E\u2019S LATE NITE\nEDITORIAL DESIGN, BRANDING, SOCIAL MEDIA, ICON DESIGN, ILLUSTRATION | CHICAGO, IL | 2024-2026\n\n\n\n\n\n\n\n \n\ud83d\udc8c HOLLIS.SEV@GMAIL.COM \u00a0 \u00a0\u260e\ufe0f 312-933-7184 \u00a0 \u00a0\ud83e\udec2 LINKEDIN"
+  },
+  "red-star-liquor-deli": {
+    "images": [
+      {
+        "height": "1603",
+        "src": "https://freight.cargo.site/w/1000/q/75/i/C2589796536879337539749953301860/4.png",
+        "width": "1876",
+        "local": "projects/red-star-liquor-deli/01.png"
+      },
+      {
+        "height": "1858",
+        "src": "https://freight.cargo.site/w/1000/q/75/i/V2589796536897784283823662853476/6.png",
+        "width": "1380",
+        "local": "projects/red-star-liquor-deli/02.png"
+      },
+      {
+        "height": "835",
+        "src": "https://freight.cargo.site/w/1000/q/75/i/U2589796536823997307528824647012/5-copy-2.png",
+        "width": "1805",
+        "local": "projects/red-star-liquor-deli/03.png"
+      },
+      {
+        "height": "3456",
+        "src": "https://freight.cargo.site/w/400/q/75/i/G2948029731569964110058139053412/3.png",
+        "width": "2304",
+        "local": "projects/red-star-liquor-deli/04.png"
+      },
+      {
+        "height": "3456",
+        "src": "https://freight.cargo.site/w/400/q/75/i/V2948029666139362880610359471460/2.png",
+        "width": "2304",
+        "local": "projects/red-star-liquor-deli/05.png"
+      },
+      {
+        "height": "3456",
+        "src": "https://freight.cargo.site/w/400/q/75/i/K2948030226754362024717342633316/5.png",
+        "width": "2304",
+        "local": "projects/red-star-liquor-deli/06.png"
+      },
+      {
+        "height": "3456",
+        "src": "https://freight.cargo.site/w/400/q/75/i/E2948030226588341328053956668772/4.png",
+        "width": "2304",
+        "local": "projects/red-star-liquor-deli/07.png"
+      },
+      {
+        "height": "1510",
+        "src": "https://freight.cargo.site/w/1000/q/75/i/F2589796536860890795676243750244/3.png",
+        "width": "1869",
+        "local": "projects/red-star-liquor-deli/08.png"
+      },
+      {
+        "height": "814",
+        "src": "https://freight.cargo.site/w/1000/q/75/i/E2589796536842444051602534198628/5-copy.png",
+        "width": "1806",
+        "local": "projects/red-star-liquor-deli/09.png"
+      },
+      {
+        "height": "1866",
+        "src": "https://freight.cargo.site/w/1000/q/75/i/H2589796536916231027897372405092/7.png",
+        "width": "1323",
+        "local": "projects/red-star-liquor-deli/10.png"
+      }
+    ],
+    "text": "HOLLI SEVERNS\nHOME\nCLIENTS\nPROJECTS\nABOUT\nCONTACT\nRED STAR LIQUOR + DELI\nEDITORIAL DESIGN, BRANDING, ICON DESIGN, ILLUSTRATION | CHICAGO, IL | 2024-2026\n\n\n\n\n\n\n\n\n\n\n\n\n \n\ud83d\udc8c HOLLIS.SEV@GMAIL.COM \u00a0 \u00a0\u260e\ufe0f 312-933-7184 \u00a0 \u00a0\ud83e\udec2 LINKEDIN"
+  }
+}
